@@ -4,7 +4,7 @@ import { Shelf } from './components/Shelf';
 export function App() {
   const vegetables = products.filter((item) => item.category === 'vegetables');
   const fruits = products.filter((item) => item.category === 'fruits');
-  const bakery = products.filter((item) => item.category === 'bakery'); // пустой массив
+  const bakery = products.filter((item) => item.category === 'bakery');
 
   return (
     <main>
